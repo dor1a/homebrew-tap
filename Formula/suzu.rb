@@ -1,8 +1,8 @@
 class Suzu < Formula
   desc "Send macOS notifications with Claude Code, Codex or suzu's own icon"
   homepage "https://github.com/dor1a/suzu"
-  url "https://github.com/dor1a/suzu/archive/refs/tags/v0.1.1.tar.gz"
-  sha256 "90635068052954651213e9eece41cef7e152e1940333fe4d583b49b6a49e5210"
+  url "https://github.com/dor1a/suzu/archive/refs/tags/v0.1.2.tar.gz"
+  sha256 "66c1e325143ff6d893825189adf9133974ec11264738376b9ce41f6d4fb00608"
   license "MIT"
 
   depends_on :macos
