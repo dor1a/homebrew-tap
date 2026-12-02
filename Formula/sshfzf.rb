@@ -4,6 +4,7 @@ class Sshfzf < Formula
   url "https://github.com/dor1a/sshfzf/archive/refs/tags/v0.2.1.tar.gz"
   sha256 "2f1b7ccc66015a95210fa55b7ce9b0d1f71f40cfd116cf5bf00560ca47e0b4b0"
   license "MIT"
+  head "https://github.com/dor1a/sshfzf.git", branch: "dev"
 
   depends_on "fzf"
 
