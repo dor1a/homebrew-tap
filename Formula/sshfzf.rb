@@ -1,8 +1,8 @@
 class Sshfzf < Formula
   desc "Pick an SSH host from a tree generated from one hosts.yaml"
   homepage "https://github.com/dor1a/sshfzf"
-  url "https://github.com/dor1a/sshfzf/archive/refs/tags/v0.2.1.tar.gz"
-  sha256 "2f1b7ccc66015a95210fa55b7ce9b0d1f71f40cfd116cf5bf00560ca47e0b4b0"
+  url "https://github.com/dor1a/sshfzf/archive/refs/tags/v0.2.2.tar.gz"
+  sha256 "520f9b245af781ac573f07f119c400cfe1956883926fa3000b5dd2cdb532d76a"
   license "MIT"
   head "https://github.com/dor1a/sshfzf.git", branch: "dev"
 
