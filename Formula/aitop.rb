@@ -1,8 +1,8 @@
 class Aitop < Formula
   desc "Live view of what Claude Code and Codex are running on this machine"
   homepage "https://github.com/dor1a/aitop"
-  url "https://github.com/dor1a/aitop/archive/refs/tags/v0.1.13.tar.gz"
-  sha256 "012cad4517f052c18fa56abadd85bf72d4aff6a33dce401f4a9f40ce009791e6"
+  url "https://github.com/dor1a/aitop/archive/refs/tags/v0.1.14.tar.gz"
+  sha256 "be0f17cf419dd60a4cbf14a3c48c18ce4815cf274548b2ae2ad4a85994ff1d2c"
   license "MIT"
 
   uses_from_macos "python"
